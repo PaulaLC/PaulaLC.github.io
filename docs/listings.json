@@ -2,8 +2,8 @@
   {
     "listing": "/index.html",
     "items": [
+      "/events/influencing-quarto.html",
       "/events/key-strategies.html",
-      "/events/netflix.html",
       "/events/recommender.html"
     ]
   }

@@ -237,3 +237,11 @@ div.quarto-post .metadata, div.quarto-post .thumbnail {
 h3.listing-title {
   font-size: 1.1rem;
 }
+
+#title-block-header.quarto-title-block.default .description {
+  font-style: italic;
+}
+
+a {
+  text-decoration: underline;
+}
